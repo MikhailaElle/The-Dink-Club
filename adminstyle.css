@@ -1,0 +1,89 @@
+
+.admin-nav {
+    background-color: #244C3A;
+    padding: 15px 0;
+}
+
+.admin-nav .navbar-brand,
+.admin-nav .nav-link {
+    color: #FFF9F0;
+}
+
+.admin-nav .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.admin-nav .nav-link:hover,
+.admin-nav .nav-link.active {
+    color: #E8BFCB;
+}
+
+.admin-container {
+    padding-top: 55px;
+    padding-bottom: 70px;
+}
+
+.admin-heading {
+    margin-bottom: 35px;
+}
+
+.admin-heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    margin-bottom: 10px;
+}
+
+.admin-heading p {
+    color: #666;
+}
+
+.admin-heading .small-label {
+    color: #713B4B;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.admin-card {
+    background-color: #FFF9F0;
+    border: 1px solid #E5DCCE;
+    border-radius: 12px;
+    padding: 28px;
+    height: 100%;
+}
+
+.admin-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.admin-card h2 {
+    color: #244C3A;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+}
+
+.admin-actions {
+    margin-top: 45px;
+}
+
+.admin-actions h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    margin-bottom: 20px;
+}
+
+.admin-button {
+    background-color: #244C3A;
+    color: #FFF9F0;
+    border: none;
+    padding: 10px 20px;
+}
+
+.admin-button:hover {
+    background-color: #713B4B;
+    color: #FFF9F0;
+}

@@ -1,0 +1,122 @@
+
+.admin-nav {
+    background-color: #244C3A;
+    padding: 15px 0;
+}
+
+.admin-nav .navbar-brand,
+.admin-nav .nav-link {
+    color: #FFF9F0;
+}
+
+.admin-nav .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.admin-nav .nav-link:hover,
+.admin-nav .nav-link.active {
+    color: #E8BFCB;
+}
+
+.admin-container {
+    padding-top: 55px;
+    padding-bottom: 70px;
+}
+
+.admin-heading {
+    margin-bottom: 30px;
+}
+
+.admin-heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+}
+
+.admin-heading p {
+    color: #666;
+}
+
+.admin-heading .small-label {
+    color: #713B4B;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.admin-table {
+    background-color: #FFF9F0;
+    vertical-align: middle;
+}
+
+.admin-table thead {
+    background-color: #244C3A;
+    color: #FFF9F0;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 14px;
+}
+
+.role-form {
+    min-width: 180px;
+}
+
+.role-form .form-select {
+    font-size: 13px;
+}
+
+.admin-button {
+    background-color: #244C3A;
+    color: #FFF9F0;
+    border: none;
+    padding: 8px 15px;
+}
+
+.admin-button:hover {
+    background-color: #713B4B;
+    color: #FFF9F0;
+}
+
+
+/* ADDED: venue list shown for the Venue Manager role */
+.venue-picker {
+    border: 1px solid #D9D0C4;
+    border-radius: 8px;
+    background-color: #FFFCF7;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    max-height: 170px;
+    overflow-y: auto;
+    min-width: 210px;
+}
+
+.venue-picker-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #713B4B;
+    margin: 0 0 6px;
+}
+
+.venue-check {
+    display: block;
+    font-size: 13px;
+    color: #244C3A;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+.venue-check input {
+    margin-right: 6px;
+}
+
+.venue-tag {
+    background-color: #E8BFCB;
+    color: #713B4B;
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-size: 10px;
+    margin-left: 4px;
+}

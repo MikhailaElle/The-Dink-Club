@@ -1,0 +1,133 @@
+
+/* =========================================
+   OPEN PLAY PAGE
+========================================= */
+
+.openplaycontainer {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.openplaycontainer > h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    text-align: center;
+}
+
+.openplaycontainer .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.sessionlist {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.sessioncard {
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.sessioncardheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.sessioncard h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 23px;
+}
+
+.sessioncard p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.joinbutton,
+.leavebutton,
+.fullbutton {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+.joinbutton {
+    background-color: #244C3A;
+}
+
+.joinbutton:hover {
+    background-color: #713B4B;
+}
+
+.leavebutton {
+    background-color: #A65D6A;
+}
+
+.leavebutton:hover {
+    background-color: #713B4B;
+}
+
+.fullbutton {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+.emptymessage {
+    background-color: #FFF9F0;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+.emptymessage h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+}
+
+@media (max-width: 576px) {
+    .openplaycontainer {
+        margin: 25px auto;
+    }
+}
+
+
+/* =========================================
+   ADDED: HOST NOTE AND VENUE FILTER NOTE
+========================================= */
+
+.hostnote {
+    margin-top: 15px;
+    padding: 10px;
+    text-align: center;
+    background-color: #F8E8ED;
+    color: #713B4B !important;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.venuefilternote {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.venuefilternote a {
+    color: #713B4B;
+    margin-left: 6px;
+}

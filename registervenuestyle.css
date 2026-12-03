@@ -1,0 +1,53 @@
+/* =========================================
+   REGISTER YOUR VENUE PAGE
+   (used together with registerstyle.css)
+========================================= */
+
+/* wider card because the form has two sections */
+.registration.venueregistration {
+    max-width: 640px;
+}
+
+/* explanation under the title */
+.venuenotice {
+    background-color: #F8E8ED;
+    color: #713B4B;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* "Your Account" and "Your Venue" headings */
+.formsectiontitle {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 22px;
+    border-bottom: 1px solid #E8BFCB;
+    padding-bottom: 8px;
+    margin: 25px 0 18px;
+}
+
+.formsectiontitle:first-of-type {
+    margin-top: 0;
+}
+
+/* the description box uses the same look as the other fields */
+.registrationform textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #B8B0A4;
+    border-radius: 8px;
+    background-color: #FFFCF7;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+    resize: vertical;
+}
+
+.registrationform textarea:focus {
+    border-color: #C9879C;
+    box-shadow: 0 0 4px rgba(201, 135, 156, 0.25);
+}

@@ -1,0 +1,184 @@
+
+/* REGISTER PAGE */
+
+
+/* MAIN BACKGROUND */
+.authenticationregistercontainer {
+    min-height: 75vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(25, 55, 39, 0.35),
+                        rgba(25, 55, 39, 0.35))
+}
+
+
+/* REGISTRATION CARD */
+.registration {
+    background-color: #FFF9F0;
+    width: 100%;
+    max-width: 520px;
+    padding: 40px;
+    border: 2px solid #244C3A;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.registration h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.registration .subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+
+/* REGISTRATION FORM FIELDS */
+.registrationform {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.registrationform label {
+    color: #244C3A;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.registrationform input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #B8B0A4;
+    border-radius: 8px;
+    background-color: #FFFCF7;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.registrationform input:focus {
+    border-color: #C9879C;
+    box-shadow: 0 0 4px rgba(201, 135, 156, 0.25);
+}
+
+
+/* TERMS AND CONDITIONS */
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    margin: 20px 0;
+}
+
+.terms input {
+    margin-top: 3px;
+    accent-color: #244C3A;
+}
+
+.terms label {
+    line-height: 1.6;
+}
+
+
+/* ERROR MESSAGE */
+.registrationerror {
+    color: #713B4B;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* SUBMIT BUTTON */
+.submitbutton {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background-color: #244C3A;
+    color: #FFF9F0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submitbutton:hover {
+    background-color: #713B4B;
+    color: #FFF9F0;
+}
+
+
+/* DIVIDER */
+.registration .divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #777;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.registration .divider::before,
+.registration .divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #B8B0A4;
+}
+
+
+/* LOGIN LINK */
+.registrationlink {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.registrationlink a {
+    color: #713B4B;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.registrationlink a:hover {
+    color: #C9879C;
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .authenticationregistercontainer {
+        padding: 35px 15px;
+    }
+
+    .registration {
+        padding: 30px 25px;
+    }
+
+    .registration h2 {
+        font-size: 29px;
+    }
+
+}

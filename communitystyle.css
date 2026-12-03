@@ -1,0 +1,201 @@
+
+/* =========================================
+   COMMUNITY PAGE
+========================================= */
+
+.communitycontainer {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* COMMUNITY INTRO */
+
+.communityintro {
+    background-color: #244C3A;
+    color: #FFF9F0;
+    text-align: center;
+    padding: 65px 25px;
+    border-radius: 12px;
+    margin-bottom: 55px;
+}
+
+.communityintro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.communityintro p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* SECTION HEADINGS */
+
+.communitysection {
+    margin-bottom: 60px;
+}
+
+.sectionheading {
+    margin-bottom: 30px;
+}
+
+.sectionheading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 30px;
+}
+
+.sectionheading p {
+    color: #777;
+}
+
+
+/* MEMBER CARDS */
+
+.memberlist {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.membercard {
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.membericon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: #E8BFCB;
+    color: #713B4B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.membercard h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 22px;
+}
+
+.username {
+    color: #A65D6A;
+    font-size: 14px;
+}
+
+.membercard p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.memberbio {
+    border-top: 1px solid #E8BFCB;
+    padding-top: 15px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+
+/* COMMUNITY SESSION CARDS */
+
+.communitysessionlist {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.communitysessioncard {
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.communitysessioncard h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    margin-bottom: 20px;
+}
+
+.communitysessioncard p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.communitybutton {
+    display: block;
+    text-align: center;
+    background-color: #244C3A;
+    color: white;
+    text-decoration: none;
+    padding: 11px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.communitybutton:hover {
+    background-color: #713B4B;
+    color: white;
+}
+
+
+/* EMPTY MESSAGE */
+
+.communityempty {
+    background-color: #FFF9F0;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    grid-column: 1 / -1;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 576px) {
+
+    .communitycontainer {
+        margin: 25px auto;
+    }
+
+    .communityintro {
+        padding: 40px 20px;
+    }
+
+    .communityintro h1 {
+        font-size: 32px;
+    }
+
+}
+
+/* ADDED: View Profile button inside the member cards */
+.membercard .communitybutton {
+    margin-top: 15px;
+}
+
+
+/* ADDED: profile photos inside the member circles */
+.membericon {
+    overflow: hidden;
+}
+
+.membericon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

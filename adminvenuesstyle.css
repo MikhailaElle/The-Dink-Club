@@ -1,0 +1,104 @@
+
+.admin-nav {
+    background-color: #244C3A;
+    padding: 15px 0;
+}
+
+.admin-nav .navbar-brand,
+.admin-nav .nav-link {
+    color: #FFF9F0;
+}
+
+.admin-nav .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.admin-nav .nav-link:hover,
+.admin-nav .nav-link.active {
+    color: #E8BFCB;
+}
+
+.admin-container {
+    padding-top: 55px;
+    padding-bottom: 70px;
+}
+
+.admin-heading {
+    margin-bottom: 30px;
+}
+
+.admin-heading h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+}
+
+.admin-heading p {
+    color: #666;
+}
+
+.admin-heading .small-label {
+    color: #713B4B;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.admin-form-card {
+    background-color: #FFF9F0;
+    border: 1px solid #E5DCCE;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+}
+
+.admin-form-card h3,
+.admin-list-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    margin-bottom: 20px;
+}
+
+.admin-form-card .form-control,
+.admin-form-card .form-select {
+    border: 1px solid #D9D0C4;
+    padding: 11px;
+}
+
+.admin-form-card .form-control:focus,
+.admin-form-card .form-select:focus {
+    border-color: #244C3A;
+    box-shadow: none;
+}
+
+.admin-button {
+    background-color: #244C3A;
+    color: #FFF9F0;
+    border: none;
+    padding: 10px 20px;
+}
+
+.admin-button:hover {
+    background-color: #713B4B;
+    color: #FFF9F0;
+}
+
+.admin-list-section {
+    margin-top: 45px;
+}
+
+.admin-table {
+    background-color: #FFF9F0;
+    vertical-align: middle;
+}
+
+.admin-table thead {
+    background-color: #244C3A;
+    color: #FFF9F0;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 14px;
+}

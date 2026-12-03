@@ -1,0 +1,209 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*KEEPS PAGE WIDTH CONSISTENT WHEN SCROLLING*/
+html {
+    overflow-y: scroll;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFF9F0;
+    color: #244C3A;
+}
+
+/* HEADER */
+header {
+    background-color: #FFF9F0;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #244C3A;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/*LOGO*/
+header .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+header .logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    color: #244C3A;
+    margin: 0;
+}
+
+header .logo p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 1.5;
+    margin: 5px 0 0;
+    padding: 0;
+}
+
+/*NAVIGATION*/
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #244C3A;
+    font-size: 14px;
+}
+
+/*This applies to all links (a) inside your navigation (nav).
+like Home, About, Venues, Login, Create Account
+When you hover over these links, their text changes to Dusty Rose.*/
+nav a:hover {
+    color: #C9879C;
+}
+
+.nav-button {
+    background-color: #E8BFCB;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+
+/*This applies only to elements with the nav-button class.
+like the login button*/
+.nav-button:hover {
+    background-color: #C9879C;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background-color: #244C3A;
+    color: #FFF9F0;
+    text-align: center;
+    padding: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header .logo {
+        align-items: center;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    header .logo h1 {
+        font-size: 25px;
+    }
+
+    .auth-container {
+        padding: 35px 15px;
+    }
+
+    .auth-card {
+        padding: 30px 25px;
+    }
+
+    .auth-card h2 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 400px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .form-options {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ACTIVE NAVIGATION LINK */
+header nav a.active {
+    border-bottom: 2px solid #244C3A;
+    padding-bottom: 8px;
+}
+
+/*BOOK A COURT DROPDOWN*/
+.nav-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.nav-dropdown .dropdown-toggle {
+    display: inline-block;
+    text-decoration: none;
+    color: #244C3A;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.nav-dropdown .dropdown-toggle:hover {
+    color: #C9879C;
+}
+
+/*DROPDOWN CONTENT*/
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 160px;
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px 15px;
+    color: #244C3A;
+    text-decoration: none;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.dropdown-content a:hover {
+    background-color: #F8E8ED;
+    color: #713B4B;
+}
+
+/*SHOW DROPDOWN WHEN HOVERING*/
+.nav-dropdown:hover .dropdown-content,
+.nav-dropdown:focus-within .dropdown-content {
+    display: block;
+}

@@ -1,0 +1,414 @@
+
+/* =========================================
+   LOGIN PAGE
+========================================= */
+
+/* MAIN BACKGROUND */
+.authenticationlogincontainer {
+    min-height: 75vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background:
+        linear-gradient(rgba(25, 55, 39, 0.35),
+                        rgba(25, 55, 39, 0.35))
+}
+
+/* LOGIN CARD */
+.login {
+    background-color: #FFF9F0;
+    width: 100%;
+    max-width: 480px;
+    padding: 45px 40px;
+    border: 1px solid #C9879C;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* SMALL HEADING */
+.loginlabel {
+    text-align: center;
+    color: #C9879C;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* MAIN HEADING */
+.login h1 {
+    font-family: 'Playfair Display', sans-serif;
+    color: #244C3A;
+    font-size: 34px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.login .subtitle {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   LOGIN FORM
+========================================= */
+
+.loginform {
+    margin-bottom: 18px;
+}
+
+.loginform label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    color: #244C3A;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+/* EMAIL AND PASSWORD INPUTS */
+.loginform input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #D5C9C1;
+    border-radius: 8px;
+    background-color: #FFFCF7;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.loginform input:focus {
+    border-color: #C9879C;
+    box-shadow: 0 0 4px rgba(201, 135, 156, 0.25);
+}
+
+
+/* =========================================
+   REMEMBER ME AND FORGOT PASSWORD
+========================================= */
+
+.loginoptions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0 22px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #244C3A;
+    margin: 0;
+}
+
+.remember input {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    accent-color: #244C3A;
+}
+
+.loginoptions a {
+    color: #713B4B;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.loginoptions a:hover {
+    color: #C9879C;
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.submitbutton {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 30px;
+    background-color: #244C3A;
+    color: #FFF9F0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submitbutton:hover {
+    background-color: #713B4B;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.loginerror {
+    color: #A83232;
+    background-color: rgba(255, 255, 255, 0.65);
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    color: #777;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.divider p {
+    margin: 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #D5C9C1;
+}
+
+
+/* =========================================
+   REGISTER LINK
+========================================= */
+
+.registrationlink {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 0;
+}
+
+.registrationlink a {
+    color: #713B4B;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.registrationlink a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.login-footer {
+    background-color: #FFF9F0;
+    border-top: 1px solid #244C3A;
+    text-align: center;
+    padding: 22px 15px;
+}
+
+.login-footer p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #713B4B;
+    margin: 4px 0;
+}
+
+
+/* =========================================
+   REGISTER PAGE STYLES
+   KEEP THESE FOR register.php
+========================================= */
+
+/* MAIN REGISTER CONTAINER */
+.register-container {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* REGISTER CARD */
+.register-card {
+    max-width: 520px;
+    padding: 35px 40px;
+}
+
+.register-card h2 {
+    font-size: 32px;
+}
+
+.register-card .subtitle {
+    margin-bottom: 25px;
+}
+
+/* GENERAL FORM FIELDS */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #B8B0A4;
+    border-radius: 8px;
+    background-color: #FFFCF7;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #244C3A;
+    box-shadow: 0 0 4px rgba(36, 76, 58, 0.25);
+}
+
+/* REGISTER BUTTON */
+.primary-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background-color: #244C3A;
+    color: #FFF9F0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background-color: #713B4B;
+}
+
+/* REGISTER OPTIONS */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    margin: 15px 0 22px;
+    gap: 10px;
+}
+
+.form-options a,
+.register-link a {
+    color: #713B4B;
+    font-weight: 500;
+}
+
+/* REGISTER LINK */
+.register-link {
+    text-align: center;
+    font-size: 12px;
+}
+
+.register-link a {
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* TAGLINE */
+.tagline {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: #777;
+    margin-top: 30px;
+}
+
+/* TERMS AND CONDITIONS */
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 11px;
+    margin: 20px 0;
+}
+
+.terms input {
+    margin-top: 3px;
+    accent-color: #244C3A;
+}
+
+.terms label {
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .authenticationlogincontainer {
+        padding: 35px 15px;
+    }
+
+    .login {
+        padding: 35px 25px;
+    }
+
+    .login h1 {
+        font-size: 28px;
+    }
+
+    .loginoptions {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ADDED: SUCCESS MESSAGE (after registering a venue) */
+.loginsuccess {
+    background-color: #F8E8ED;
+    color: #713B4B;
+    border-radius: 8px;
+    padding: 10px 14px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}

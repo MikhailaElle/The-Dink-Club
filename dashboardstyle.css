@@ -1,0 +1,348 @@
+
+/*DASHBOARD*/
+
+/*MAIN CONTAINER*/
+.dashboardcontainer {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+
+/*WELCOME SECTION*/
+.dashboardwelcome {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    background-color: #F8E8ED;
+    padding: 40px;
+    border-radius: 15px;
+    min-height: 300px;
+}
+
+.dashboardwelcome > div:first-child {
+    min-width: 0;
+}
+
+.dashboardwelcome h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.dashboardwelcome p {
+    font-family: 'Poppins', sans-serif;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.dashboardlabel {
+    color: #C9879C !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.welcomeimage {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.welcomeimage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 1%; /* 1% – very top, 100% – very bottom */
+}
+
+
+/*SECTION HEADINGS*/
+.dashboardactions h2,
+.dashboardactivity h2,
+.dashboardcommunity h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+
+/*QUICK ACTION CARDS*/
+.dashboardactions {
+    width: 100%;
+}
+
+.actioncards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+}
+
+.actioncard {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 28px;
+    min-height: 220px;
+    transition: 0.3s ease;
+}
+
+.actioncard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.actioncard h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.actioncard p {
+    font-family: 'Poppins', sans-serif;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.7;
+    flex-grow: 1;
+    margin-bottom: 20px;
+}
+
+.actioncard a,
+.activityempty a,
+.dashboardcommunity a {
+    display: inline-block;
+    background-color: #244C3A;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.actioncard a:hover,
+.activityempty a:hover,
+.dashboardcommunity a:hover {
+    background-color: #C9879C;
+    color: white;
+}
+
+
+/*MEMBER ACTIVITY*/
+.dashboardactivity {
+    width: 100%;
+}
+
+.activityheading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.activityheading h2 {
+    margin-bottom: 0;
+}
+
+.activityheading a {
+    color: #713B4B;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.activityheading a:hover {
+    color: #C9879C;
+}
+
+.activityempty {
+    width: 100%;
+    background-color: #FFF9F0;
+    border: 1px dashed #C9879C;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.activityempty h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 23px;
+}
+
+.activityempty p {
+    font-family: 'Poppins', sans-serif;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 10px auto 20px;
+}
+
+
+/*COMMUNITY SECTION*/
+.dashboardcommunity {
+    width: 100%;
+    background-color: #244C3A;
+    color: white;
+    border-radius: 15px;
+    padding: 40px;
+}
+
+.dashboardcommunity h2 {
+    color: #FFF9F0;
+    margin-bottom: 15px;
+}
+
+.dashboardcommunity p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 22px;
+}
+
+.dashboardcommunity .dashboardlabel {
+    color: #E8BFCB !important;
+}
+
+
+/*RESPONSIVE DESIGN*/
+@media (max-width: 992px) {
+
+    .dashboardwelcome {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        padding: 30px;
+    }
+
+    .dashboardwelcome h1 {
+        font-size: 30px;
+    }
+
+    .actioncards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .dashboardcontainer {
+        width: 92%;
+        margin: 30px auto;
+        gap: 35px;
+    }
+
+    .dashboardwelcome {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .dashboardwelcome h1 {
+        font-size: 29px;
+    }
+
+    .welcomeimage {
+        height: 220px;
+    }
+
+    .actioncards {
+        grid-template-columns: 1fr;
+    }
+
+    .actioncard {
+        min-height: auto;
+    }
+
+    .activityheading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .dashboardcommunity {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .dashboardwelcome h1 {
+        font-size: 25px;
+    }
+
+    .dashboardactions h2,
+    .dashboardactivity h2 {
+        font-size: 23px;
+    }
+
+    .activityheading {
+        flex-direction: column;
+    }
+
+}
+
+
+/* =========================================
+   ADDED: UPCOMING ACTIVITIES LIST
+========================================= */
+
+.activitylist {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.activityitem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 18px 22px;
+}
+
+.activityitem h3 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.activityitem p {
+    font-family: 'Poppins', sans-serif;
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+.activitytag {
+    background-color: #E8BFCB;
+    color: #713B4B;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+}

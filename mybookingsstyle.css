@@ -1,0 +1,197 @@
+
+/* =========================================
+   MY BOOKINGS PAGE
+========================================= */
+
+.mybookingscontainer {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.mybookingscontainer > h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    text-align: center;
+}
+
+.mybookingscontainer .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.bookinglist {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.bookingcard {
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.bookingcardheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.bookingcard h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 23px;
+}
+
+.bookingcard p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.bookingstatus {
+    background-color: #E8BFCB;
+    color: #713B4B;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.cancelbutton {
+    width: 100%;
+    padding: 10px;
+    background-color: #A65D6A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.cancelbutton:hover {
+    background-color: #713B4B;
+}
+
+.emptybookings {
+    background-color: #FFF9F0;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+.emptybookings h2 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+}
+
+.bookbutton {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #244C3A;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.bookbutton:hover {
+    background-color: #713B4B;
+    color: white;
+}
+
+@media (max-width: 576px) {
+    .mybookingscontainer {
+        margin: 25px auto;
+    }
+}
+
+
+/* =========================================
+   HISTORY, STATUS COLORS AND HOST OPEN PLAY  - added
+========================================= */
+
+/* heading of each group (Upcoming, History...) */
+.bookinggroupheading {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 26px;
+    margin: 45px 0 20px;
+}
+
+/* status colors (the default pink is kept for PENDING) */
+.bookingstatus.status-confirmed,
+.bookingstatus.status-open,
+.bookingstatus.status-full {
+    background-color: #244C3A;
+    color: #FFF9F0;
+}
+
+.bookingstatus.status-completed {
+    background-color: #C9BDAE;
+    color: #3D3D3D;
+}
+
+.bookingstatus.status-cancelled,
+.bookingstatus.status-declined,
+.bookingstatus.status-expired {
+    background-color: #A65D6A;
+    color: white;
+}
+
+/* small notes inside a booking card */
+.bookingnote {
+    font-size: 13px;
+    font-style: italic;
+    color: #713B4B !important;
+}
+
+/* HOST AN OPEN PLAY (collapsible form) */
+.hostdetails {
+    margin-top: 15px;
+    border: 1px dashed #C9879C;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.hostdetails summary {
+    cursor: pointer;
+    color: #713B4B;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.hostdetails form {
+    margin-top: 12px;
+}
+
+.hostdetails .form-label {
+    font-size: 13px;
+    color: #244C3A;
+    margin-bottom: 4px;
+}
+
+.hostbutton {
+    width: 100%;
+    padding: 10px;
+    background-color: #244C3A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hostbutton:hover {
+    background-color: #713B4B;
+}
+
+/* ADDED: link inside the subtitle (Play History) */
+.subtitle a {
+    color: #713B4B;
+}

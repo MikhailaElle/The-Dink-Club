@@ -1,0 +1,234 @@
+/* =========================================
+   BOOK COURT PAGE
+========================================= */
+
+.bookingcontainer {
+    max-width: 750px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: #FFF9F0;
+    border: 1px solid #E8BFCB;
+    border-radius: 12px;
+}
+
+.bookingcontainer h1 {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.bookingcontainer .subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.bookingcontainer label {
+    color: #244C3A;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.bookingcontainer .form-control,
+.bookingcontainer .form-select {
+    padding: 11px;
+    border: 1px solid #C9879C;
+    border-radius: 6px;
+}
+
+.bookingcontainer .form-control:focus,
+.bookingcontainer .form-select:focus {
+    border-color: #244C3A;
+    box-shadow: 0 0 0 0.2rem rgba(36, 76, 58, 0.15);
+}
+
+
+/* BOOKING BUTTON */
+
+.bookingbutton {
+    width: 100%;
+    padding: 12px;
+    background-color: #244C3A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.bookingbutton:hover {
+    background-color: #713B4B;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 576px) {
+
+    .bookingcontainer {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+
+}
+
+
+/* =========================================
+   TIME SLOTS (OPEN / BOOKED)  - added
+========================================= */
+
+.slotgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.slothint {
+    grid-column: 1 / -1;
+    color: #666;
+    font-size: 13px;
+    margin: 0;
+}
+
+.slot {
+    padding: 9px 6px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1px solid #244C3A;
+    background-color: #FFF9F0;
+    color: #244C3A;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* free slot */
+.slot.openslot:hover {
+    background-color: #E8BFCB;
+    color: #713B4B;
+}
+
+/* slot chosen by the player */
+.slot.selected {
+    background-color: #244C3A;
+    color: #FFF9F0;
+}
+
+/* booked / open play / past slot */
+.slot.taken {
+    background-color: #E5DCCE;
+    border-color: #E5DCCE;
+    color: #888;
+    cursor: not-allowed;
+}
+
+.slotlegend {
+    color: #666;
+    font-size: 12px;
+    margin: 10px 0 0;
+}
+
+
+/* =========================================
+   MONTHLY CALENDAR AND SELECTED TIME  - added
+========================================= */
+
+.calendar {
+    border: 1px solid #C9879C;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #FFFCF7;
+}
+
+.calendarheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+#calendartitle {
+    font-family: 'Playfair Display', serif;
+    color: #244C3A;
+    font-size: 20px;
+}
+
+.calendarnav {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background-color: #E8BFCB;
+    color: #713B4B;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.calendarnav:hover:not(:disabled) {
+    background-color: #C9879C;
+    color: white;
+}
+
+/* previous month button when the current month is shown */
+.calendarnav:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.calendarweekdays,
+.calendardays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    text-align: center;
+}
+
+.calendarweekdays span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #713B4B;
+    margin-bottom: 6px;
+}
+
+.calendarday {
+    padding: 8px 0;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #244C3A;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.calendarday:hover {
+    background-color: #E8BFCB;
+    color: #713B4B;
+}
+
+/* today */
+.calendarday.istoday {
+    border-color: #244C3A;
+}
+
+/* date chosen by the player */
+.calendarday.selectedday {
+    background-color: #244C3A;
+    color: #FFF9F0;
+}
+
+/* shows the chosen hours and the total price */
+.slotsummary {
+    margin: 12px 0 0;
+    color: #244C3A;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.formmessage {
+    color: #A83232;
+    font-size: 13px;
+    margin: 0 0 5px;
+}
